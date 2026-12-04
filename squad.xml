@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!DOCTYPE squad SYSTEM "squad.dtd">
+<?xml-stylesheet href="squad.xsl" type="text/xsl"?>
+<squad nick="TORSH">
+    <name>Moy KLAN</name>
+    <email>test@example.com</email>
+    <web></web>
+    <picture>logo.paa</picture>
+    <title>Klan</title>
+
+    <member id="76561199243946787" nick="ДыкаДычка">
+        <name>Igrok</name>
+        <email>test@example.com</email>
+        <icq>N/A</icq>
+        <remark>Member</remark>
+    </member>
+</squad>
